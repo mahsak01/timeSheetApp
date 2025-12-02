@@ -2,7 +2,7 @@
   "name": "سیستم ثبت ساعت کاری",
   "short_name": "ساعت کاری",
   "description": "سیستم مدیریت و ثبت ساعت کاری کارکنان",
-  "start_url": "/",
+  "start_url": "/timeSheetApp/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#2c3e50",
@@ -11,7 +11,7 @@
   "lang": "fa",
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "/timeSheetApp/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
