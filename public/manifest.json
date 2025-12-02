@@ -1,0 +1,21 @@
+{
+  "name": "سیستم ثبت ساعت کاری",
+  "short_name": "ساعت کاری",
+  "description": "سیستم مدیریت و ثبت ساعت کاری کارکنان",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2c3e50",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
